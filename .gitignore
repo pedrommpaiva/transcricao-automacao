@@ -1,0 +1,41 @@
+# Dados e saídas — nunca versionados
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.pdf
+*.gpkg
+*.zip
+*.gz
+*.json
+!requirements*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Credenciais
+.env
+*.env
+*token*
+*secret*
+*credential*
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
